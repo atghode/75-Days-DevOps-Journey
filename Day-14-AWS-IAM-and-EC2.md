@@ -182,26 +182,4 @@ Some questions I practised:
 9. What is the difference between Stop and Terminate?
 10. What is EBS?
 
-## 10. Day 14 Completion Status
-
-- [x] AWS fundamentals and Regions.
-- [x] Availability Zones.
-- [x] IAM Users, Groups, Roles and Policies.
-- [x] IAM security and least privilege.
-- [x] EC2 fundamentals.
-- [x] AMI and instance types.
-- [x] Key pairs and SSH.
-- [x] Security Groups and EBS.
-- [x] EC2 lifecycle.
-- [x] Practical assignments completed.
-- [x] Knowledge assessment completed – 10/10.
-
-## Learning Progress
-
-**Day 14/77 – Completed**
-
-**Next Topic: Day 15 – EC2: AMI, EBS and Snapshots**
-
-Continuing my journey towards becoming a skilled DevOps Engineer.
-
 #DevOps #AWS #AmazonWebServices #AWSEC2 #AWSIAM #CloudComputing #Linux #CloudInfrastructure #DevOpsEngineer #CloudEngineer #AWSCloud #CloudSecurity #SystemAdministration #LearningInPublic #DevOpsJourney
