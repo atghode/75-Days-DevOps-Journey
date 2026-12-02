@@ -137,17 +137,7 @@ Continuing my 77-Day DevOps Learning Challenge, one day at a time.
 #DevOps #AWS #AmazonWebServices #AWSSecurity #SecurityGroups #NetworkACL #NACL #SSH #CloudSecurity #CloudComputing #AWSCloud #Linux #SystemAdministration #CloudInfrastructure #LearningInPublic #DevOpsJourney #77DaysOfDevOps
 ```
 
-### Upload to GitHub
 
-1. Open your DevOps learning repository in VS Code.
-2. Create a new file named `Day-17-AWS-Security-Groups-NACL-and-SSH.md`.
-3. Paste the documentation and save it.
-4. Open the VS Code terminal and run:
-
-```bash
-git add Day-17-AWS-Security-Groups-NACL-and-SSH.md
-git commit -m "Add Day 17 AWS Security Groups NACL and SSH"
-git push origin main
 ```
 
 <badge color="success">Day 17 learning documentation ready</badge>
